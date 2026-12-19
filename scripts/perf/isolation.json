@@ -1,0 +1,13 @@
+{
+  "configRoots": [
+    "Library/Application Support/local.velanex.relay",
+    "Library/Application Support/local.velanex.relay.dev"
+  ],
+  "configDirectories": ["profiles"],
+  "configExtensions": [".yaml", ".yml", ".json", ".js"],
+  "processNames": {
+    "app": "clash-verge",
+    "core": "verge-mihomo",
+    "service": "clash-verge-service"
+  }
+}
